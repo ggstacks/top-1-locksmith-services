@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Top 1 Locksmith Services - Lock Replacement News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest lock replacement news and tips from Top 1 Locksmith Services in Springfield, Missouri.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 29 Apr 2026 23:37:52 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>top1locksmithllc@gmail.com (Top 1 Locksmith Services)</managingEditor>
+    <webMaster>top1locksmithllc@gmail.com (Top 1 Locksmith Services)</webMaster>
+    
+  </channel>
+</rss>
